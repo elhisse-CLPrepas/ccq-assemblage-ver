@@ -1,0 +1,274 @@
+{
+  "front_docs": [
+    "/tmp/ccq_v5_build_ziwvrs8y/src_v3/front/00-couverture-a4.docx",
+    "/tmp/ccq_v5_build_ziwvrs8y/src_v3/front/01-page-de-titre.docx",
+    "/tmp/ccq_v5_build_ziwvrs8y/src_v3/front/02-mentions-legales.docx",
+    "/tmp/ccq_v5_build_ziwvrs8y/src_v3/front/03-dedicace.docx",
+    "/tmp/ccq_v5_build_ziwvrs8y/src_v3/front/04-remerciements.docx",
+    "/tmp/ccq_v5_build_ziwvrs8y/src_v3/front/05-avant-propos.docx",
+    "/tmp/ccq_v5_build_ziwvrs8y/src_v3/front/06-preface.docx"
+  ],
+  "body_docs": [
+    {
+      "code": "CH00",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH00_premium.docx",
+      "chapter_label": "Introduction générale",
+      "title": "INTRODUCTION GÉNÉRALE — Chapitre 00",
+      "key_sections": [
+        "Pourquoi ce livre maintenant",
+        "Un contexte scientifique, technologique et humain en tension",
+        "Mon parcours et ma démarche"
+      ],
+      "word_count": 2926
+    },
+    {
+      "code": "CH01",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH01_premium.docx",
+      "chapter_label": "Chapitre 1",
+      "title": "Qu’est-ce que la conscience ?",
+      "key_sections": [
+        "Entrer dans la question",
+        "L’évidence immédiate de la conscience",
+        "Quelques définitions de la conscience"
+      ],
+      "word_count": 1562
+    },
+    {
+      "code": "CH02",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH02_premium.docx",
+      "chapter_label": "Chapitre 2",
+      "title": "Les différents niveaux de conscience",
+      "key_sections": [
+        "Pourquoi parler de niveaux de conscience",
+        "La conscience personnelle : le moi vécu de l’intérieur",
+        "La conscience relationnelle : le moi exposé à autrui"
+      ],
+      "word_count": 3130
+    },
+    {
+      "code": "CH03",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH03_premium.docx",
+      "chapter_label": "Chapitre 3",
+      "title": "De la conscience collective classique à l’idée de champ",
+      "key_sections": [
+        "L’intuition d’un champ d’information collectif",
+        "Ce que la physique quantique apporte au niveau intuitif",
+        "Définir la conscience collective quantique"
+      ],
+      "word_count": 3166
+    },
+    {
+      "code": "CH04",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH04_premium.docx",
+      "chapter_label": "Chapitre 4",
+      "title": "Rupture quantique : de la physique classique à la physique quantique",
+      "key_sections": [
+        "La vision classique du monde",
+        "Les limites de la vision classique",
+        "Naissance de la physique quantique"
+      ],
+      "word_count": 1843
+    },
+    {
+      "code": "CH05",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH05_premium.docx",
+      "chapter_label": "Chapitre 5",
+      "title": "Principes clés de la physique quantique",
+      "key_sections": [
+        "Dualité onde–particule",
+        "Superposition d’états",
+        "Intrication et non-localité"
+      ],
+      "word_count": 1887
+    },
+    {
+      "code": "CH06",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH06_premium.docx",
+      "chapter_label": "Chapitre 6",
+      "title": "Particules subatomiques et structure de la réalité",
+      "key_sections": [
+        "Entrer dans la structure du réel",
+        "Particules, champs et vide : le triptyque fondamental",
+        "Infiniment petit et organisation du monde"
+      ],
+      "word_count": 3738
+    },
+    {
+      "code": "CH07",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH07_premium.docx",
+      "chapter_label": "Chapitre 7",
+      "title": "Conscience Collective Quantique",
+      "key_sections": [
+        "Temps objectif et temps subjectif",
+        "Relativité, gravitation et espace-temps",
+        "Temps psychologique et conscience"
+      ],
+      "word_count": 3422
+    },
+    {
+      "code": "CH08",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH08_premium.docx",
+      "chapter_label": "Chapitre 8",
+      "title": "Crises actuelles en physique fondamentale",
+      "key_sections": [
+        "Pourquoi parler de crises en physique fondamentale",
+        "Unification des interactions : le rêve d’une cohérence totale",
+        "Matière sombre et énergie sombre : un univers majoritairement inconnu"
+      ],
+      "word_count": 4374
+    },
+    {
+      "code": "CH09",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH09_premium.docx",
+      "chapter_label": "Chapitre 9",
+      "title": "Le champ quantique",
+      "key_sections": [
+        "Pourquoi mettre le champ au centre",
+        "De la notion classique de champ à la théorie quantique des champs",
+        "Vide quantique, fluctuations et potentiel d’existence"
+      ],
+      "word_count": 1905
+    },
+    {
+      "code": "CH10",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH10_premium.docx",
+      "chapter_label": "Chapitre 10",
+      "title": "Conscience et champ d’information",
+      "key_sections": [
+        "Pourquoi parler de champ de conscience",
+        "Hypothèses sur un champ de conscience",
+        "Corrélations, synchronicités, intrication et mental"
+      ],
+      "word_count": 3305
+    },
+    {
+      "code": "CH11",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH11_premium.docx",
+      "chapter_label": "Chapitre 11",
+      "title": "Conscience collective quantique",
+      "key_sections": [
+        "Pourquoi nommer la conscience collective quantique",
+        "Définition de travail de la conscience collective quantique",
+        "Pensées, émotions et croyances partagées"
+      ],
+      "word_count": 3504
+    },
+    {
+      "code": "CH12",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH12_premium.docx",
+      "chapter_label": "Chapitre 12",
+      "title": "Harmonie, résonance et alignement",
+      "key_sections": [
+        "Pourquoi parler d’harmonie, de résonance et d’alignement",
+        "Vibrations et résonance : donner un sens précis",
+        "Alignement corps–esprit–valeurs"
+      ],
+      "word_count": 4468
+    },
+    {
+      "code": "CH13",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH13_premium.docx",
+      "chapter_label": "Chapitre 13",
+      "title": "Biologie quantique : état des lieux",
+      "key_sections": [
+        "Pourquoi parler de biologie quantique",
+        "Où le quantique intervient dans le vivant",
+        "Cas emblématiques"
+      ],
+      "word_count": 1787
+    },
+    {
+      "code": "CH14",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH14_premium.docx",
+      "chapter_label": "Chapitre 14",
+      "title": "Guerison et champs de conscience",
+      "key_sections": [
+        "Pourquoi relier guérison et champs de conscience",
+        "Guérir la personne plutot que le symptome",
+        "Rôle des états intérieurs"
+      ],
+      "word_count": 1814
+    },
+    {
+      "code": "CH15",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH15_premium.docx",
+      "chapter_label": "Chapitre 15",
+      "title": "Maitrise de la relation esprit-corps",
+      "key_sections": [
+        "Pourquoi parler de maîtrise de la relation esprit-corps",
+        "Perceptions, pensées et émotions : la chaîne intérieure",
+        "Effets sur le corps et le cerveau"
+      ],
+      "word_count": 1811
+    },
+    {
+      "code": "CH16",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH16_premium.docx",
+      "chapter_label": "Chapitre 16",
+      "title": "Croyances culturelles, spiritualité et inconscient collectif",
+      "key_sections": [
+        "Pourquoi les croyances comptent",
+        "Rituels, défunts et spiritualité",
+        "Figures symboliques et comportements collectifs"
+      ],
+      "word_count": 2973
+    },
+    {
+      "code": "CH17",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH17_premium.docx",
+      "chapter_label": "Chapitre 17",
+      "title": "Machines quantiques et avantage quantique",
+      "key_sections": [
+        "Pourquoi parler de machines quantiques",
+        "Ordinateurs quantiques : principes et architectures",
+        "Suprématie quantique ou avantage quantique"
+      ],
+      "word_count": 1503
+    },
+    {
+      "code": "CH18",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH18_premium.docx",
+      "chapter_label": "Chapitre 18",
+      "title": "Conscience Collective Quantique",
+      "key_sections": [
+        "Définir précisément ce que l’on appelle intelligence artificielle",
+        "Simulation de la conscience et conscience réelle",
+        "Ce que l’IA change déjà dans l’esprit humain"
+      ],
+      "word_count": 3372
+    },
+    {
+      "code": "CH19",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH19_premium.docx",
+      "chapter_label": "Chapitre 19",
+      "title": "Scénarios pour une civilisation de conscience collective quantique",
+      "key_sections": [
+        "Pourquoi parler de scénarios de civilisation",
+        "Quatre trajectoires possibles",
+        "Responsabilité individuelle et collective"
+      ],
+      "word_count": 750
+    },
+    {
+      "code": "CH20",
+      "source_path": "/tmp/ccq_v5_build_ziwvrs8y/premium_body/CH20_premium.docx",
+      "chapter_label": "Conclusion générale",
+      "title": "Conclusion générale",
+      "key_sections": [
+        "Ce que ce livre a rendu pensable",
+        "Ce que change réellement la perspective de conscience collective quantique",
+        "Ce que cette perspective n’autorise pas"
+      ],
+      "word_count": 3138
+    }
+  ],
+  "back_docs": [
+    "/tmp/ccq_v5_build_ziwvrs8y/src_v3/back/Annexe-Principes-Physique-Quantique-CCQ.docx",
+    "/tmp/ccq_v5_build_ziwvrs8y/src_v3/back/Annexe-Experiences-Fondatrices-Physique-Quantique-CCQ.docx",
+    "/tmp/ccq_v5_build_ziwvrs8y/src_v3/back/Annexe-Interpretations-Physique-Quantique-CCQ.docx",
+    "/tmp/ccq_v5_build_ziwvrs8y/src_v3/back/Annexe-Limites-Abus-Faux-Usages-Quantique-CCQ.docx",
+    "/tmp/ccq_v5_build_ziwvrs8y/src_v3/back/Bibliographie-CCQ.docx",
+    "/tmp/ccq_v5_build_ziwvrs8y/src_v3/back/Glossaire-CCQ.docx"
+  ],
+  "body_total_words": 56378
+}
